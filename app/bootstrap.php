@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__.'/monitor.php';
 // A shared lock keeps an update from replacing files used by an active request.
 if(PHP_SAPI!=='cli'&&!defined('SVM_UPDATE_ENTRY')){
  $svmAppLock=fopen(dirname(__DIR__).'/private/app.lock','c+');

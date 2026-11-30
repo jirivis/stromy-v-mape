@@ -326,5 +326,11 @@
   "app/tree_share_tokens.php",
   "database/migrations/09_tree_event_dates.sql",
   "database/migrations/09_tree_event_dates_checks.json",
-  "map/public/js/popup_controls.js"
+  "map/public/js/popup_controls.js",
+  "app/monitor.php",
+  "app/monitor_db.php",
+  "diagnostics/index.php",
+  "diagnostics/collect.php",
+  "diagnostics/browser.js",
+  "docs/MONITORING.md"
 ]

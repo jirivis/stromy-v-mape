@@ -35,6 +35,7 @@ $dashboardInToolbar = in_array(basename($_SERVER['SCRIPT_NAME'] ?? ''), ['client
 
     <link rel="stylesheet" href="/assets/css/admin_style.css?v=dashboard-nav-2">
 	<script src="/assets/js/admin.js" defer></script>
+<?=svmMonitorBrowserTag()?>
 </head>
 
 <body class="admin-page">

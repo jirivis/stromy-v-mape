@@ -83,6 +83,7 @@ $showProjectTableLink = true;
 
     <link rel="stylesheet" href="map_viewport.css?v=20261030">
 <link rel="stylesheet" href="areas_map.css?v=2.3">
+<?=svmMonitorBrowserTag()?>
 </head>
 
 <body class="tree-map-page">

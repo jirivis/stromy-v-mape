@@ -317,7 +317,7 @@ dashboardTool('/map/public/project_tools/settings.php','Nastavení projektu','Vl
     <?php if ($isSuperAdmin === 1): ?>
 
         <div class="admin-menu-card">
-            <h3>Nastavení systému</h3><p><a href="/updates/">Aktualizace aplikace</a></p>
+            <h3>Nastavení systému</h3><p><a href="/diagnostics/">Diagnostika hostingu a odezvy</a></p><p><a href="/updates/">Aktualizace aplikace</a></p>
             <p>Globální nastavení aplikace a její konfigurace.</p>
         </div>
 
